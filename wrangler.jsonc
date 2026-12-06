@@ -1,0 +1,7 @@
+{
+  "name": "portal-268910-worker",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-06",
+  "no_bundle": true,
+  "workers_dev": false
+}

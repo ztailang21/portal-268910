@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="268910.xyz 的个人学习与工具导航，收录求职备考与效率工具。">
+  <title>学习与工具导航 · 268910.xyz</title>
+  <script>
+    (() => {
+      let theme;
+      try { theme = localStorage.getItem('portal-theme'); } catch {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./data/sites.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="frame header-row">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand-label">
+          <strong>268910.xyz</strong>
+          <span>个人学习与工具空间</span>
+        </span>
+      </a>
+      <button class="theme-toggle" id="theme-toggle" type="button" hidden>
+        <span class="theme-icon" aria-hidden="true"></span>
+        <span id="theme-label"></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="frame">
+    <div class="overview">
+      <h1>学习与工具导航</h1>
+      <div class="stats">
+        <div><strong id="live-count">—</strong><span>已上线</span></div>
+        <div><strong id="category-count">—</strong><span>站点分类</span></div>
+      </div>
+    </div>
+
+    <section class="directory" aria-label="站点目录">
+      <div class="toolbar" id="toolbar" hidden>
+        <div class="filters" id="filters" role="group" aria-label="按分类筛选"></div>
+        <div class="search">
+          <span class="search-icon" aria-hidden="true"></span>
+          <input id="search" type="search" aria-label="搜索站点" aria-keyshortcuts="/"
+            placeholder="搜索名称、标签或域名" autocomplete="off" spellcheck="false">
+          <kbd aria-hidden="true">/</kbd>
+        </div>
+      </div>
+      <div class="site-grid" id="site-grid"></div>
+      <p class="empty-state" id="empty-state" role="status" hidden></p>
+      <p class="visually-hidden" id="feedback" role="status"></p>
+      <noscript><p class="empty-state">启用 JavaScript 后即可查看站点目录。</p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="frame footer-row">
+      <span>268910.xyz <span class="footer-year">© 2026</span></span>
+      <span>基于 Cloudflare Workers 驱动</span>
+    </div>
+  </footer>
+</body>
+</html>
