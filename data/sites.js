@@ -1,6 +1,23 @@
 // 供 file:// 预览和线上读取失败时使用。更新 sites.json 后同步此数组。
 window.PORTAL_SITES = [
   {
+    "id": "shebao-sprint",
+    "name": "社会保障学 · 一日通关台",
+    "subtitle": "66 道复习题 + 2 道必考大题 · 8 小时闭环",
+    "category": "课程备考",
+    "status": "live",
+    "url": "https://shebao.268910.xyz/",
+    "backupUrl": "https://ztailang21.github.io/shebao-sprint/",
+    "healthUrl": "https://shebao.268910.xyz/api/health",
+    "description": "将 66 道社会保障复习题降维拆解为 7 大逻辑通关关卡，每题配 10 秒秒懂、记忆口诀、487 个关键词遮罩背诵与采分点自测，内置养老金与医保自费交互沙盘及考前 30 分钟总表。",
+    "highlights": ["7 大一日通关关卡", "487 关键词遮罩背诵", "养老金/医保交互沙盘", "多设备云同步"],
+    "domainLabel": "shebao.268910.xyz",
+    "actionLabel": "开始一日通关 →",
+    "accent": "#1B365D",
+    "featured": true,
+    "updatedAt": "2026-12-30"
+  },
+  {
     "id": "picc-quiz",
     "name": "中国人保笔试冲刺",
     "subtitle": "综合类管理培训生 · 2027 届校招",
